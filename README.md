@@ -1,4 +1,4 @@
-# Hi there, I'm Adam Haji Muse 👋
+# Hi there, I'm Adam Haji Muse 👋📈 📡 
 
 ### Telecommunications & RAN Engineer | Data Analytics Enthusiast | Technology Professional
 
